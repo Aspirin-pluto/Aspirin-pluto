@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="176" viewBox="0 0 340 176" role="img" aria-label="Project languages">
 <rect x="0.5" y="0.5" width="339" height="175" rx="12" fill="#FFFFFF" stroke="#E7E3DE"/>
 <text x="22" y="38" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#B23A3A">Project Languages</text>
-<text x="22" y="57" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#7A7A7A">Primary language · 3 repositories</text>
+<text x="22" y="57" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#7A7A7A">Primary language · 3 code repositories</text>
 <path d="M27.0,74.0 H219.4 V84.0 H27.0 A5.0,5.0 0 0 1 22.0,79.0 V79.0 A5.0,5.0 0 0 1 27.0,74.0 Z" fill="#3572A5"/><path d="M219.4,74.0 H313.0 A5.0,5.0 0 0 1 318.0,79.0 V79.0 A5.0,5.0 0 0 1 313.0,84.0 H219.4 Z" fill="#3D6117"/>
 <circle cx="26" cy="108" r="3.4" fill="#3572A5"/><text x="38" y="112" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2B2B2B">Python 66.70%</text><circle cx="26" cy="130" r="3.4" fill="#3D6117"/><text x="38" y="134" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2B2B2B">TeX 33.30%</text>
 <text x="22" y="162" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" fill="#A8A29B">Includes private repositories</text>
