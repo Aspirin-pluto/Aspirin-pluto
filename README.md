@@ -46,6 +46,6 @@
 
 <!--
 维护说明：
-  统计卡片的数字在 assets/generate.py 的 DATA 里，改完运行 `python assets/generate.py` 重新生成两张 SVG。
+  统计卡片的数字在 assets/generate.py 的 DATA 里，改完运行 `python assets/generate.py` 重新生成两张 SVG（细节见 assets/README.md）。
   有新论文或新开源项目时更新一次 Research Projects 表格即可。
 -->
