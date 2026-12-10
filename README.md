@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>阿司匹林-冥王星 · Aspirin-pluto</h1>
+<h1> Aspirin</h1>
 
 <em>Certified benchmarking &nbsp;·&nbsp; SAT solver ranking &nbsp;·&nbsp; Sequential fraud detection</em>
 
